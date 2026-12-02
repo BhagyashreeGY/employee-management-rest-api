@@ -37,7 +37,7 @@ A RESTful API built using Python, FastAPI, and SQLite to manage employee records
 
 1. Clone the repository:
 
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   https://github.com/BhagyashreeGY/employee-management-rest-api.git
 
 2. Navigate to the project folder:
 
